@@ -55,3 +55,6 @@ $string['size:large'] = 'Large';
 $string['size:medium'] = 'Medium';
 $string['size:small'] = 'Small';
 $string['webmode'] = 'Web report';
+// Skillman.
+$string['param:skillman'] = 'Skillman';
+$string['skillmanmembers'] = 'Only Skillman members';
